@@ -4,7 +4,7 @@
 
 🎓 ECE Student | 🇮🇳 India
 
-🌱 I’m currently learning **DSA, VLSI, Embedded Systems, AI/ML & Salesforce**
+🌱 I’m currently learning **DSA, VLSI, Embedded Systems, AI/ML**
 
 👨‍💻 I’m currently working on **IoT & Embedded Systems Projects**
 
