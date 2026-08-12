@@ -21,11 +21,3 @@
 ### 🛠️ Languages and Tools
 
 **C++ | Python | JavaScript | HTML | CSS | Git | GitHub | Arduino | ESP32 | Raspberry Pi | Salesforce | VS Code**
-
-### 📊 GitHub Stats
-
-![Prathiksha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=prathikshadv2005&show_icons=true&theme=default)
-
-### 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=prathikshadv2005)
